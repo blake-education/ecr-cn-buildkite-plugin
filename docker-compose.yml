@@ -1,6 +1,6 @@
 version: '2'
 services:
   tests:
-    image: buildkite/plugin-tester:latest@sha256:476a1024936901889147f53d2a3d8e71e99d76404972d583825514f5608083dc
+    image: buildkite/plugin-tester:latest@sha256:d98a205bfa208328119cea31d49915a5212cec9ef78d1667e2b46433c30b31e7
     volumes:
       - ".:/plugin:ro"
